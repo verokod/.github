@@ -73,6 +73,7 @@ Support is completely voluntary and unlocks nothing — every feature is already
 - **Support:** verokod.support@gmail.com
 - **GitHub:** https://github.com/verokod
 - **Website:** https://verokod.github.io/all-browser-cleaner/
+- **Advertise With Us:** https://verokod.github.io/all-browser-cleaner/advertise
 - Found a bug or have an idea? Open an issue on the tool's repository — real feedback shapes what gets built next.
 
 <p align="center">
