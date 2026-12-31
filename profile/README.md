@@ -42,7 +42,7 @@ Windows PCs collect history, cookies, cache and site data across every browser i
 
 - Detects **every installed browser automatically** — Chrome, Edge, Brave, Firefox, Vivaldi, DuckDuckGo and more
 - Cleans history, downloads list, cookies, cache, site storage, site settings and autofill data
-- **Per-browser selection** — a browser you don't tick is never closed and never touched
+- **Per-browser selection** — during cleaning, a browser you don't tick is never closed and never touched (Restore affects every browser in the backup, except Protected ones)
 - **Protect lock** — mark your main browser as Protected and it can never be cleaned by accident
 - **Bookmarks and extensions are never removed**
 - Optional deep items (saved passwords, extension storage) stay **off by default** and ask for extra confirmation
@@ -77,5 +77,5 @@ Support is completely voluntary and unlocks nothing — every feature is already
 - Found a bug or have an idea? Open an issue on the tool's repository — real feedback shapes what gets built next.
 
 <p align="center">
-  <sub>© 2026 Verokod. Built independently, with respect for the people who use it.</sub>
+  <sub>© 2026–2027 Verokod. Built independently, with respect for the people who use it.</sub>
 </p>
